@@ -7,44 +7,163 @@
 <title>【3日間限定】AIフク業完全攻略プレミアム動画</title>
 <meta property="og:title" content="【3日間限定】AIフク業完全攻略プレミアム動画">
 <meta property="og:image" content="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
-:root{--pink:#e8466b;--coral:#ec7a6a;--ink:#3a2a2e;--green:#06c755;--band:linear-gradient(90deg,#c9a3c6 0%,#ec7f74 55%,#f4b67a 100%)}
+:root{--brown:#7a4a14;--dark:#6b5433;--gold1:#e9d7ae;--gold2:#d3b87f;--red:#8f1d1d;--red2:#b0262b;--beige:#f5efe3;--ink:#3b2a1a;--line:#06c755;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff7f2 0%,#fdeef3 100%);line-height:1.8;-webkit-text-size-adjust:100%}
-.wrap{max-width:640px;margin:0 auto;padding:0 0 110px}
-img{display:block;width:100%;height:auto}
-.box{margin:20px 16px;padding:20px 16px;background:#fff;border-radius:16px;box-shadow:0 4px 16px rgba(232,70,107,.12);text-align:center}
-.notice{font-weight:700;color:var(--pink);font-size:17px}
-.timer-label{font-weight:700;font-size:15px;margin-bottom:8px}
-.timer{display:flex;justify-content:center;gap:8px}
-.unit{min-width:64px;background:var(--pink);color:#fff;border-radius:10px;padding:8px 4px 6px}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:#e9e2d4;line-height:1.85;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;background:#fff;padding-bottom:96px;overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+.serif{font-family:var(--serif)}
+.band{background:linear-gradient(180deg,var(--gold1),var(--gold2));padding:16px 12px;text-align:center}
+.band h2{font-family:var(--serif);font-weight:900;font-style:italic;color:#fff;font-size:25px;line-height:1.4;letter-spacing:.04em;text-shadow:0 2px 8px rgba(110,80,30,.55)}
+.band h2 small{display:block;font-size:15px;font-style:normal;letter-spacing:.1em}
+.band.dark{background:var(--dark)}
+.band.dark h2{font-style:normal;text-shadow:none;font-size:21px}
+.pad{padding:28px 18px}
+.bg-beige{background:var(--beige)}
+.brown{color:var(--brown)}
+.center{text-align:center}
+.lead-s{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:17px;text-align:center;line-height:1.7}
+.mark{color:var(--red2)}
+/* 重要 */
+.alert{background:#f1e8d8;padding:26px 16px 22px;text-align:center}
+.alert .tag{display:inline-block;background:linear-gradient(180deg,#c3332f,#8f1d1d);color:#fff;font-family:var(--serif);font-weight:900;font-size:28px;padding:4px 26px;border-radius:8px;box-shadow:0 3px 0 #5e1010;letter-spacing:.08em}
+.alert .title{display:inline-block;margin-top:16px;background:#8a7457;color:#fff;font-family:var(--serif);font-weight:700;font-size:18px;padding:3px 10px}
+.alert .sub{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:14px;margin-top:4px}
+.del{background:#fff;padding:20px 14px 18px;text-align:center}
+.del p{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:15px}
+.del .box{display:inline-block;background:var(--red2);color:#fff;font-size:24px;font-weight:900;padding:0 10px;margin:0 4px;vertical-align:middle;font-family:var(--serif)}
+.timer{display:flex;justify-content:center;gap:6px;margin:16px 0 6px}
+.unit{min-width:62px;background:#2b2018;color:#fff;border-radius:6px;padding:6px 2px 4px}
 .num{display:block;font-size:28px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
-.per{display:block;font-size:12px;font-weight:700}
-.deadline{margin-top:10px;font-size:14px;font-weight:700}
-.video{position:relative;margin:20px 16px;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.per{display:block;font-size:11px;font-weight:700;color:#e9d7ae}
+.deadline{font-weight:700;color:var(--red2);font-size:15px}
+.strip{background:var(--red);color:#fff;text-align:center;font-family:var(--serif);font-weight:700;font-size:12.5px;padding:6px 8px}
+/* チェック行 */
+.checks{list-style:none;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:center;background:linear-gradient(90deg,#e6f3f7,#d8e3f1);padding:11px 12px;font-weight:700;font-size:15.5px;line-height:1.5}
+.checks li::before{content:"";flex:0 0 22px;height:22px;border:2px solid #d4a531;border-radius:3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5L20 6' fill='none' stroke='%23d4a531' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.checks.plain li{background:#fffaf0;border:1px solid #e6d6b2}
+/* 動画 */
+.video{position:relative;padding-top:56.25%;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.lead{font-size:16px;font-weight:700}
-.lead strong{color:var(--pink);font-size:18px}
-.btn{display:block;margin:16px auto 0;max-width:420px;padding:18px 12px;background:var(--green);color:#fff;font-size:18px;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:0 6px 0 #04a045;animation:pulse 1.8s ease-in-out infinite}
-.btn small{display:block;font-size:12px;font-weight:700;opacity:.95}
+/* CTA */
+.cta{padding:26px 16px 28px;text-align:center;background:#fff}
+.cta .catch{font-family:var(--serif);font-weight:900;color:var(--brown);font-size:20px;letter-spacing:.04em}
+.btn{display:block;margin:12px auto 0;max-width:460px;padding:10px 10px 14px;background:linear-gradient(180deg,#a3262a,var(--red));border-radius:18px;text-decoration:none;color:#fff;box-shadow:0 5px 0 #4f0d0d,0 8px 16px rgba(0,0,0,.2);animation:pulse 1.8s ease-in-out infinite}
+.btn .pill{display:block;background:#fff;color:var(--red);border-radius:999px;font-weight:900;font-size:16px;padding:4px 8px}
+.btn .main{display:block;font-weight:900;font-size:21px;margin-top:6px;letter-spacing:.02em}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-.sub{display:inline-block;margin-top:14px;font-size:13px;color:#7a6a6e}
-.sec{margin:36px 0 0}
-.sec h2{margin:0 16px 14px;padding:12px 10px;background:var(--band);color:#fff;font-size:19px;font-weight:800;text-align:center;border-radius:12px;letter-spacing:.04em;line-height:1.5}
-.sec h2 small{display:block;font-size:13px;font-weight:700;opacity:.95}
-.slides{margin:0 16px;display:grid;gap:12px}
-.slides img{border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.08);background:#fff}
-.note{margin:10px 16px 0;font-size:13px;color:#7a6a6e;text-align:center}
-.intro{margin:0 16px 14px;font-size:15px;font-weight:700;text-align:center}
-.intro strong{color:var(--pink)}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08);text-align:center}
-.sticky a{display:block;max-width:420px;margin:0 auto;padding:13px 10px;background:var(--green);color:#fff;font-size:16px;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:0 4px 0 #04a045}
-.sticky .left{display:block;margin-top:4px;font-size:11px;font-weight:700;color:var(--pink);font-variant-numeric:tabular-nums}
-.ended{display:none}
+.cta .note{font-size:13px;color:#7a6a5e;margin-top:12px}
+.cta .note a{color:#7a6a5e}
+/* 特典 */
+.kicker{font-family:var(--serif);font-weight:900;color:var(--brown);font-size:20px;text-align:center}
+.kicker2{display:inline-block;background:#2b2018;color:#fff;font-family:var(--serif);font-weight:900;font-size:19px;padding:2px 12px;letter-spacing:.2em;margin-top:6px}
+.big10{margin:14px -18px 0;background:linear-gradient(180deg,#3a2c1e,#1d150e);padding:14px 10px;text-align:center}
+.big10 b{font-family:var(--serif);font-weight:900;font-style:italic;color:#f3dfb0;font-size:36px;letter-spacing:.04em}
+.big10 b em{font-size:52px;font-style:italic;color:#fff}
+.big10 span{display:block;color:#f3dfb0;font-family:var(--serif);font-weight:700;font-size:15px}
+.tk-title{margin:26px auto 16px;font-family:var(--serif);font-weight:900;color:var(--brown);font-size:21px;text-align:center;display:flex;align-items:center;gap:12px;justify-content:center}
+.tk-title::before,.tk-title::after{content:"";height:1px;width:56px;background:#c9ab73}
+.tk-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 8px}
+.tk-grid img{width:100%;mix-blend-mode:multiply}
+/* セミナー */
+.worries{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.worries p{background:#fff;border:1px solid #e1d3b5;border-radius:14px;padding:10px 8px;font-size:14px;font-weight:700;text-align:center;line-height:1.55;position:relative}
+.forU{margin:18px 0 0;font-family:var(--serif);font-weight:900;font-size:22px;text-align:center;color:var(--ink)}
+.semi-box{margin-top:16px;border:2px solid var(--gold2);background:#fffdf7;padding:16px 14px}
+.semi-box h3{font-family:var(--serif);font-weight:900;color:var(--red2);font-size:19px;text-align:center;margin-bottom:10px;line-height:1.5}
+.semi-box h3 small{display:block;color:var(--brown);font-size:14px}
+.talk{display:grid;gap:8px;margin-bottom:14px}
+.talk p{background:#f3f0ea;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14.5px;text-align:center}
+/* 2STEP */
+.step2{display:flex;gap:14px;align-items:center}
+.phone{flex:0 0 48%;background:#111;border-radius:30px;padding:10px 7px 14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.phone .scr{background:#8caed8;border-radius:22px;padding:34px 8px 16px;position:relative;min-height:260px}
+.phone .scr::before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:42%;height:12px;background:#111;border-radius:0 0 10px 10px}
+.me{display:flex;justify-content:flex-end;margin-bottom:10px}
+.me span{background:#7be27a;border-radius:14px;padding:4px 10px;font-size:11px;font-weight:700}
+.you{display:flex;gap:5px;align-items:flex-start}
+.you img{width:24px;height:24px;border-radius:50%;object-fit:cover;flex:0 0 24px}
+.card{background:#fff;border-radius:10px;overflow:hidden;font-size:10.5px;flex:1}
+.card .t{font-weight:800;padding:8px 8px 0;line-height:1.4}
+.card .d{padding:0 8px 6px;color:#555}
+.card .b{margin:0 6px 7px;background:#08bf5a;color:#fff;font-weight:700;text-align:center;border-radius:6px;padding:4px 0}
+.steps{flex:1;font-family:var(--serif);font-weight:900;font-size:17px;line-height:1.55}
+.steps p+p{margin-top:16px}
+.steps .n{display:block;font-size:15px;color:var(--brown);letter-spacing:.06em}
+.steps .g{color:#2aa84a}
+/* 実例 */
+.case{background:#fff;border:1px solid #e6d6b2;margin-top:16px;padding:16px 14px;text-align:center}
+.case .who{display:inline-block;background:var(--dark);color:#fff;font-weight:700;font-size:13px;padding:2px 12px;border-radius:999px}
+.case .who b{font-size:16px;margin-left:6px}
+.case .res{font-family:var(--serif);font-weight:900;font-size:16px;margin-top:8px;color:var(--brown)}
+.case .res strong{display:block;color:var(--red2);font-size:30px;line-height:1.3}
+.case img{width:78%;margin:12px auto 0;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+/* 感想 */
+.voice{display:flex;gap:10px;align-items:flex-start;margin-top:18px}
+.voice .ic{flex:0 0 46px;height:46px;border-radius:50%;background:#f3e6cd;display:flex;align-items:center;justify-content:center}
+.voice .ic svg{width:28px;height:28px}
+.voice .bub{flex:1;background:#e8fbef;border-radius:4px 16px 16px 16px;padding:12px 14px;font-size:14.5px;line-height:1.8;white-space:pre-line}
+/* 価格 */
+.price{border:2px solid var(--gold2);background:#fff;padding:18px 12px;text-align:center}
+.price .name{display:inline-block;background:var(--dark);color:#fff;font-weight:700;padding:2px 12px;font-size:15px}
+.price .row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px}
+.price .old{font-family:var(--serif);font-weight:900;font-size:15px;color:#6b5b4b}
+.price .old s{display:block;font-size:28px;text-decoration-color:var(--red2);text-decoration-thickness:3px}
+.price .arrow{color:var(--red2);font-size:30px;font-weight:900}
+.price .new{font-family:var(--serif);font-weight:900;color:var(--red2);font-size:14px}
+.price .new b{display:block;font-size:52px;line-height:1.1}
+.price .off{margin-top:8px;display:inline-block;background:var(--red2);color:#fff;font-weight:900;font-size:20px;padding:2px 16px;border-radius:4px}
+/* 理由 */
+.q{font-family:var(--serif);font-weight:900;font-size:23px;color:var(--brown);text-align:center;line-height:1.5}
+.reasons{display:grid;gap:12px;margin-top:16px}
+.reasons div{background:#fff;border-left:6px solid var(--gold2);padding:12px 14px;font-weight:800;font-size:16px;line-height:1.55}
+.reasons div span{display:block;font-size:12px;color:var(--brown);font-weight:700}
+.grow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px;text-align:center}
+.grow div{background:#fff;border:1px solid #e6d6b2;padding:8px 4px;font-size:12.5px;font-weight:700;color:#6b5b4b}
+.grow b{display:block;font-size:17px;color:var(--red2);white-space:nowrap}
+.grow div:nth-child(2) b{font-size:19px}
+.grow div:nth-child(3) b{font-size:20px}
+.conclusion{margin-top:18px;text-align:center;font-family:var(--serif);font-weight:900;font-size:20px;color:var(--red2);line-height:1.6}
+.conclusion small{display:block;font-size:14px;color:var(--brown)}
+/* プロフィール */
+.prof{text-align:center}
+.avatar{width:170px;height:170px;margin:4px auto 0;border-radius:50%;padding:6px;background:conic-gradient(#f9b44c,#ee5a6f,#c13584,#833ab4,#f9b44c)}
+.avatar img{width:100%;height:100%;border-radius:50%;border:4px solid #fff;object-fit:cover;transform:scale(1)}
+.prof .role{margin-top:12px;color:var(--red2);font-weight:800;font-size:14px}
+.prof .name{color:var(--red2);font-weight:900;font-size:26px;line-height:1.3}
+.prof .list{list-style:none;margin:14px auto 0;text-align:left;display:inline-block;font-weight:700;font-size:15.5px;line-height:2}
+.prof .list li::before{content:"✓";color:#d4a531;font-weight:900;margin-right:8px}
+.prof .list li.hl{color:var(--red2)}
+.story{margin-top:22px;text-align:left;font-size:15.5px;line-height:1.95}
+.story p+p{margin-top:14px}
+.story .h{font-family:var(--serif);font-weight:900;color:var(--brown);font-size:18px;text-align:center;margin-top:24px}
+.story .em{font-weight:800;color:var(--red2)}
+.story .num900{font-family:var(--serif);font-weight:900;font-size:34px;color:var(--red2);text-align:center;line-height:1.2}
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:12px;text-align:center}
+.road div{background:#fff;border:1px solid #e6d6b2;padding:8px 2px;font-size:11.5px;font-weight:700;color:#6b5b4b;line-height:1.4}
+.road b{display:block;color:var(--red2);font-size:14px;margin-top:2px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:16px}
+.photos img{width:100%;aspect-ratio:433/560;object-fit:cover}
+/* 最後 */
+.last{background:linear-gradient(180deg,#fbf6ec,#f1e6cf);padding:30px 18px;text-align:center}
+.last .s{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:15px}
+.last .m{font-family:var(--serif);font-weight:900;font-size:24px;color:var(--ink);margin-top:4px;line-height:1.5}
+.last .m2{margin-top:12px;font-weight:700;font-size:15px}
+/* 固定ボタン */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.1);text-align:center}
+.sticky a{display:block;max-width:460px;margin:0 auto;padding:11px 10px;background:linear-gradient(180deg,#a3262a,var(--red));color:#fff;font-size:16px;font-weight:900;text-decoration:none;border-radius:12px;box-shadow:0 4px 0 #4f0d0d}
+.sticky .left{display:block;margin-top:3px;font-size:11px;font-weight:800;color:var(--red2);font-variant-numeric:tabular-nums}
+.ended{display:none;padding:28px 16px;text-align:center}
+.ended p:first-child{font-family:var(--serif);font-weight:900;color:var(--red2);font-size:20px}
 .is-ended .live,.is-ended .sticky{display:none}
 .is-ended .ended{display:block}
-.is-ended .wrap{padding-bottom:48px}
-footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:28px}
+.is-ended .wrap{padding-bottom:0}
+footer{text-align:center;font-size:12px;color:#9a8a7a;padding:18px 0}
 </style>
 </head>
 <body>
@@ -52,9 +171,14 @@ footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:28px}
   <img src="hero.jpg" alt="2027年最新版 最短で月20万を目指す AIフク業完全攻略プレミアム動画">
 
   <div class="live">
-    <div class="box">
-      <p class="notice">⚠️この動画は3日間限定公開です</p>
-      <p class="timer-label">視聴期限まで残り</p>
+    <!-- 重要 -->
+    <div class="alert">
+      <span class="tag">重要！</span><br>
+      <span class="title">AIフク業完全攻略プレミアム動画</span>
+      <p class="sub">をご覧いただく前に…</p>
+    </div>
+    <div class="del">
+      <p>このページは<span class="box">3日間限定</span>配信です。</p>
       <div class="timer" aria-live="polite">
         <div class="unit"><span class="num" data-t="d">-</span><span class="per">日</span></div>
         <div class="unit"><span class="num" data-t="h">-</span><span class="per">時間</span></div>
@@ -63,90 +187,233 @@ footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:28px}
       </div>
       <p class="deadline" data-deadline></p>
     </div>
+    <div class="strip">※期限を過ぎるとこのページは表示されなくなります。</div>
 
-    <section class="sec">
-      <h2>この動画で学べること</h2>
-      <div class="slides"><img src="img/manabu.jpg" alt="この動画で学べる事：AI初心者でも副業で安定的に月20万を稼ぐ方法／AIを使って稼ぐ仕組み／家事育児で忙しい主婦が在宅で稼ぐ方法／月20万円稼ぐ具体的な手順" loading="lazy"></div>
-    </section>
+    <!-- 学べること -->
+    <div class="band"><h2>この動画で学べる事</h2></div>
+    <div class="pad">
+      <ul class="checks">
+        <li>AI初心者でも副業で安定的に月20万を稼ぐ方法</li>
+        <li>AIを使って稼ぐ仕組み</li>
+        <li>家事育児で忙しい主婦が在宅で稼ぐ方法</li>
+        <li>月20万円稼ぐ具体的な手順</li>
+      </ul>
+    </div>
 
     <div class="video">
       <iframe src="https://www.youtube-nocookie.com/embed/G_1nbZHotVk?rel=0&playsinline=1" title="AIフク業完全攻略プレミアム動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
-    <div class="box">
-      <p class="lead">動画を見終わったら<br>下のボタンからLINEで<br><strong>「参加希望」</strong>と送ってください☺️</p>
-      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る<small>ロードマップセミナーの日程が届きます</small></a>
-      <a class="sub" href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a>
+    <div class="cta">
+      <p class="catch">＼動画を見終わったら／</p>
+      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B"><span class="pill">超豪華10大特典がもらえる</span><span class="main">LINEで「参加希望」と送る</span></a>
+      <p class="note">ロードマップセミナーの日程が届きます<br><a href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a></p>
     </div>
 
-    <section class="sec">
-      <h2>ゆんの自己紹介</h2>
-      <div class="slides">
-        <img src="img/profile.jpg" alt="ゆん 1日1時間のAI在宅ワーク。福岡のフリーランス／正社員×子育てから副業をスタート／副業開始1ヶ月で収益化／3ヶ月で月10万円達成／現在は在宅で月40〜50万円" loading="lazy">
-        <img src="img/work.jpg" alt="在宅やカフェで仕事をするゆんの写真" loading="lazy">
+    <!-- 10大特典 -->
+    <div class="pad bg-beige">
+      <p class="kicker">さらに…</p>
+      <p class="center"><span class="kicker2">参加者限定特典</span></p>
+      <div class="big10"><b>超豪華<em>10</em>大特典</b><span>をプレゼント！</span></div>
+      <p class="lead-s" style="margin-top:14px">10大特典は<br>セミナー参加者限定で配布します。</p>
+      <p class="tk-title">特典内容</p>
+      <div class="tk-grid">
+        <img src="img/t01.jpg" alt="2027年最新版 AI副業完全攻略ロードマップ" loading="lazy">
+        <img src="img/t02.jpg" alt="完全攻略 AI×note収益化ロードマップ" loading="lazy">
+        <img src="img/t03.jpg" alt="プロが使う神プロンプト20選" loading="lazy">
+        <img src="img/t04.jpg" alt="売れるnoteサムネプロンプト集" loading="lazy">
+        <img src="img/t05.jpg" alt="Google AI Studio完全マニュアル" loading="lazy">
+        <img src="img/t06.jpg" alt="忙しい人必見 1日1時間でできるAI副業5選" loading="lazy">
+        <img src="img/t07.jpg" alt="実践Manusマニュアル" loading="lazy">
+        <img src="img/t08.jpg" alt="note×Claude神プロンプト10選" loading="lazy">
+        <img src="img/t09.jpg" alt="AIで時給1万円も可能 ブログ記事作成5ステップ" loading="lazy">
+        <img src="img/t10.jpg" alt="noteに使えるおすすめAIツール5選" loading="lazy">
       </div>
-    </section>
-
-    <section class="sec">
-      <h2>講座生の実例紹介</h2>
-      <div class="slides">
-        <img src="img/jirei1.jpg" alt="47歳 会社員 未経験から4ヶ月で月187,400円達成" loading="lazy">
-        <img src="img/jirei2.jpg" alt="35歳 育休中 子育てをしながら3ヶ月で月173,900円達成" loading="lazy">
-        <img src="img/jirei3.jpg" alt="57歳 パート スキル0から4ヶ月で月152,300円達成" loading="lazy">
-      </div>
-    </section>
-
-    <section class="sec">
-      <h2><small>動画をご覧になった方へ</small>AI副業ロードマップセミナー</h2>
-      <div class="slides">
-        <img src="img/seminar.jpg" alt="スキル・経験・知識ゼロから月20万円を目指せる 最新版AI副業ロードマップセミナー" loading="lazy">
-        <img src="img/naiyou.jpg" alt="AI副業で月20万稼ぐまでのロードマップ／初心者でもすぐに実践できるAI副業3ステップ" loading="lazy">
-        <img src="img/shoninzu.jpg" alt="少人数限定でのセミナー開催 各日程5〜20名ほど" loading="lazy">
-      </div>
-    </section>
-
-    <section class="sec">
-      <h2>セミナーに参加した方の声</h2>
-      <div class="slides"><img src="img/koe.jpg" alt="AIロードマップセミナーに参加した方の声" loading="lazy"></div>
-      <p class="note">画像を2本の指で広げると大きく読めます</p>
-    </section>
-
-    <section class="sec">
-      <h2><small>セミナー参加者限定</small>超豪華10大特典をプレゼント</h2>
-      <div class="slides"><img src="img/tokuten.jpg" alt="10大特典はセミナー参加者限定で配布" loading="lazy"></div>
-    </section>
-
-    <section class="sec">
-      <h2>このページ経由限定の特別価格</h2>
-      <div class="slides">
-        <img src="img/kakaku.jpg" alt="AI副業ロードマップセミナー 通常価格9,800円（税込）" loading="lazy">
-        <img src="img/muryo.jpg" alt="このページ経由限定 100%OFF 通常価格9,800円→0円" loading="lazy">
-      </div>
-    </section>
-
-    <section class="sec">
-      <h2>参加方法はかんたん2ステップ</h2>
-      <div class="slides">
-        <img src="img/step.jpg" alt="STEP1 公式LINEに「参加希望」と送信 STEP2 予約フォームから希望の日時を選択" loading="lazy">
-        <img src="img/sanka.jpg" alt="「参加希望」とLINEに送ってください" loading="lazy">
-      </div>
-    </section>
-
-    <div class="box">
-      <p class="notice">このページは3日間限定公開です</p>
-      <p class="deadline" data-deadline></p>
-      <p class="lead" style="margin-top:10px">LINEで<strong>「参加希望」</strong>と送って<br>セミナーの日程を選んでください☺️</p>
-      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る<small>ロードマップセミナーの日程が届きます</small></a>
-      <a class="sub" href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a>
-      <p class="note">ご不明点・ご質問は<br>LINEからお問い合わせください</p>
     </div>
+
+    <!-- セミナー -->
+    <img src="img/seminar.jpg" alt="スキル・経験・知識ゼロから月20万円を目指せる 最新版AI副業ロードマップセミナー" loading="lazy">
+    <div class="band"><h2>ロードマップセミナーとは？</h2></div>
+    <div class="pad bg-beige">
+      <div class="worries">
+        <p>AIを使いこなせる<br>気がしない</p>
+        <p>自分に向いている<br>AI副業がわからない</p>
+        <p>まず何から始めたら<br>いいんだろう？</p>
+        <p>行き詰まったら<br>どうしよう？</p>
+      </div>
+      <p class="lead-s" style="margin-top:16px">AI副業を実践して本気で人生を変えたい！<br>毎月安定して月20〜30万円の収入を作りたい！</p>
+      <p class="forU">そんなあなたのために</p>
+      <div class="semi-box">
+        <h3><small>AI副業ロードマップセミナー</small>でお伝えすること</h3>
+        <ul class="checks plain">
+          <li>AI副業で月20万稼ぐまでのロードマップ</li>
+          <li>初心者でもすぐに実践できるAI副業3ステップ</li>
+        </ul>
+      </div>
+      <div class="semi-box">
+        <h3>少人数限定でのセミナー開催<small>各日程5～20名ほど</small></h3>
+        <div class="talk">
+          <p>大人数のセミナーだと…<br>話についていけないかも</p>
+          <p>理解できないかも</p>
+        </div>
+        <ul class="checks plain">
+          <li>わからないところを解決できる</li>
+          <li>確認しながら進めることができる</li>
+          <li>AI副業の具体的なやり方がわかる</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 2STEP -->
+    <div class="band"><h2>参加方法は簡単2STEP</h2></div>
+    <div class="pad">
+      <div class="step2">
+        <div class="phone" aria-hidden="true">
+          <div class="scr">
+            <div class="me"><span>参加希望</span></div>
+            <div class="you">
+              <img src="img/face.jpg" alt="">
+              <div class="card">
+                <p class="t">ロードマップセミナーに参加する</p>
+                <p class="d">↓↓↓</p>
+                <p class="b">日程を選択する</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="steps">
+          <p><span class="n">STEP1</span>公式LINEへ<br><span class="g">『参加希望』</span>と送信</p>
+          <p><span class="n">STEP2</span>予約フォームから<br>希望の日時を選択</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta bg-beige">
+      <p class="catch">＼このページ経由限定で無料！／</p>
+      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B"><span class="pill">超豪華10大特典がもらえる</span><span class="main">LINEで「参加希望」と送る</span></a>
+    </div>
+
+    <!-- 実例 -->
+    <div class="band"><h2>講座生の実例紹介</h2></div>
+    <div class="pad bg-beige">
+      <div class="case" style="margin-top:0">
+        <span class="who">実例①<b>47歳 会社員</b></span>
+        <p class="res">未経験から4ヶ月で<strong>月187,400円達成！</strong></p>
+        <img src="img/report1.jpg" alt="講座生の日報 金額187,400円" loading="lazy">
+      </div>
+      <div class="case">
+        <span class="who">実例②<b>35歳 育休中</b></span>
+        <p class="res">子育てをしながら3ヶ月で<strong>月173,900円達成！</strong></p>
+        <img src="img/report2.jpg" alt="講座生の日報 金額173,900円" loading="lazy">
+      </div>
+      <div class="case">
+        <span class="who">実例③<b>57歳 パート</b></span>
+        <p class="res">スキル0から4ヶ月で<strong>月152,300円達成！</strong></p>
+        <img src="img/report3.jpg" alt="講座生の日報 金額152,300円" loading="lazy">
+      </div>
+    </div>
+
+    <!-- 感想 -->
+    <div class="band"><h2>ロードマップセミナー<br>に参加した方の声</h2></div>
+    <div class="pad" id="voices"></div>
+
+    <!-- 価格 -->
+    <div class="band"><h2>このページ経由限定の<br>特別価格</h2></div>
+    <div class="pad bg-beige">
+      <div class="price">
+        <span class="name">AI副業ロードマップセミナー</span>
+        <div class="row">
+          <p class="old">通常価格<s>¥9,800</s><span style="font-size:11px">(税込)</span></p>
+          <span class="arrow">▶</span>
+          <p class="new">このページ経由限定<b>¥0</b></p>
+        </div>
+        <span class="off">100%OFF</span>
+      </div>
+    </div>
+
+    <!-- 理由 -->
+    <div class="pad">
+      <p class="q">何か裏があるんじゃないの？</p>
+      <p class="lead-s" style="margin-top:10px">無料かつここまでの特典を<br>つけている理由</p>
+      <div class="reasons">
+        <div><span>理由1</span>リスク少なく取り組んでほしい</div>
+        <div><span>理由2</span>今から確実に来るAIの波に<br>いち早く乗ってほしい</div>
+      </div>
+      <p class="lead-s" style="margin-top:22px">AI人材に必要な学習量が<br>年々増えていく</p>
+      <div class="grow">
+        <div>現在<b>10時間</b></div>
+        <div>2027年<b>100時間</b></div>
+        <div>2030年<b>1,000時間</b></div>
+      </div>
+      <p class="conclusion"><small>ビジネスの世界は流れが早い</small>1ヶ月遅れるだけで<br>数百万円損することも…</p>
+      <p class="conclusion">結論：今すぐ始めたほうが良い</p>
+    </div>
+
+    <!-- プロフィール -->
+    <div class="band"><h2>ゆんのプロフィール</h2></div>
+    <div class="pad prof">
+      <div class="avatar"><img src="img/face.jpg" alt="ゆん"></div>
+      <p class="role">＼1日1時間のAI在宅ワーク／</p>
+      <p class="name">ゆん</p>
+      <ul class="list">
+        <li>福岡のフリーランス</li>
+        <li>正社員×子育てから副業をスタート</li>
+        <li>副業開始1ヶ月で収益化</li>
+        <li>3ヶ月で月10万円達成</li>
+        <li class="hl">現在は在宅で月40〜50万円</li>
+      </ul>
+      <div class="story">
+        <p class="h">過去のゆん</p>
+        <p>正社員×子育て。時短で給料ダウン。自分の時間はゼロ。</p>
+        <p>2人の育児と仕事の両立。物価と税金は年々上がるのに、時短で給料が減る。家族に我慢をさせてしまう。将来への不安…。</p>
+        <p>「SNSを使えば簡単に稼げる！」と話を聞きにいくことに…</p>
+        <p class="center brown" style="font-weight:700">初めての副業でかかった費用</p>
+        <p class="num900">900,000円</p>
+        <p>育休中に3ヶ月、言われたことをやり続けるも<span class="em">1円も稼げず…</span></p>
+        <p>「私には副業で稼ぐなんて無理なんだ」<br>「家族に申し訳ない…」</p>
+        <p class="h">AIとの出会い</p>
+        <p>副業で稼げないのは才能ではなく、<span class="em">取り組むべき副業が間違っているだけ</span>だ！</p>
+        <p>AIを正しく使えば初心者でも稼げる！</p>
+        <div class="road">
+          <div>副業開始</div>
+          <div>1ヶ月目<b>収益化</b></div>
+          <div>3ヶ月目<b>月10万円</b></div>
+          <div>現在<b>月40〜50万円</b></div>
+        </div>
+        <p class="h">理想の生活ができるように</p>
+        <ul class="checks plain" style="margin-top:12px">
+          <li>完全在宅 時間にとらわれずカフェや自宅で仕事</li>
+          <li>子どもとの時間が増えた</li>
+          <li>お金の心配が減った</li>
+          <li>年に10回以上旅行へ</li>
+        </ul>
+      </div>
+      <div class="photos">
+        <img src="img/work1.jpg" alt="自宅で仕事をするゆん" loading="lazy">
+        <img src="img/work2.jpg" alt="自宅で仕事をするゆん" loading="lazy">
+        <img src="img/work3.jpg" alt="カフェで仕事をするゆん" loading="lazy">
+        <img src="img/work4.jpg" alt="カフェで仕事をするゆん" loading="lazy">
+      </div>
+    </div>
+
+    <!-- 最後 -->
+    <div class="last">
+      <p class="s">最後に私が伝えたいこと</p>
+      <p class="m">人生の選択肢を<br>広げてください</p>
+      <p class="m2">ロードマップセミナーでお会いできることを<br>楽しみにしています！</p>
+    </div>
+    <div class="cta">
+      <p class="catch">＼3日間限定で完全無料！／</p>
+      <p class="deadline" data-deadline style="margin-top:4px"></p>
+      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B"><span class="pill">超豪華10大特典がもらえる</span><span class="main">LINEで「参加希望」と送る</span></a>
+      <p class="note">ご不明点・質問はLINEからお問い合わせください！<br><a href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a></p>
+    </div>
+    <div class="strip">※期限を過ぎるとこのページは表示されなくなります。</div>
   </div>
 
   <div class="ended">
-    <div class="box">
-      <p class="notice">視聴期限が終了しました</p>
-      <p>プレミアム動画の公開期間は終了しました。<br>ご覧いただきありがとうございました。</p>
-    </div>
+    <p>視聴期限が終了しました</p>
+    <p>プレミアム動画の公開期間は終了しました。<br>ご覧いただきありがとうございました。</p>
   </div>
 
   <footer>© ゆん</footer>
@@ -159,6 +426,22 @@ footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:28px}
 
 <script>
 (function(){
+  var voices=[
+"本日はお忙しいところありがとうございました！\n\nこれ無料でいいんですか？\nという内容でまだ余韻に至ってます（笑）\n\n特典動画を見て自分にAIを使いこなせるのか不安でしたが、今日のzoomでその不安はなくなりました😂\n\n正直動画を見るまでは副業を諦めていたのですが、ゆんさんのおかげで一度挑戦してみてもいいのかなと思えました！\n今日が人生の転機になれるように頑張ろうと思います！\n\nこれからよろしくお願いします🙇‍♀️",
+"昨日はありがとうございました🙇‍♀️\n\n私自身、AIを今まで全く触ってこなかったので、自分にできるか不安でいっぱいだったのですが、ゆんさんのロードマップを見てこれなら自分にできそうと思えました😊\nこれから頑張っていくのでよろしくお願いします😓",
+"先ほどはありがとうございました！\n\nこういう1対1での相談が初めてだったので、怖い人だったらどうしようとか、初心者の自分でもできるのかなとか、色々不安だったのですが、全くそんなことはなくて、すごく優しくて寄り添って話をしてくれたので安心しました😮‍💨\n\nいつも発信を見ていてまさかゆんさん本人と話せることになるとは思っていなかったのでめちゃくちゃ緊張しました笑\n\n今悩んでいることを全て話せて解決策まで提示していただき本当にありがとうございます🙇‍♀️",
+"今までAIをどう使ったら良いのかわからなかったのですが、これから何をしていったらいいのかが全て明確になったので、頑張ってみようと思いました！\n\n本日は本当にありがとうございました！",
+"本日はありがとうございました。\n\n今の時代AIは使った方が良いんだろうなと思っていたのですが、正直使い道がよくわからなくて、全く使ってきませんでした。\nそんな中ゆんさんを見かけて、勇気を出して今回申し込ませていただきました。\n\nAIの使い方やライティングを使った稼ぎ方まで説明していただきとてもわかりやすかったです。\nこれからもっとAIを使って今年中には稼げるように頑張ります。\n\n今回本当に申し込んで良かったです。",
+"今日は長い時間ありがとうございました🙇‍♀️\n\nまさかAIでここまで簡単に副業ができるとは思ってもいませんでした！\n今まで、いろんな副業の話を聞いてきましたが、これなら自分にもできるかも、と思ったのは今回が初めてでした😳\n\nこの機会を逃したら今後絶対後悔すると思うので、ぜひ挑戦してみたいです！！\n\nこれからどうぞよろしくお願いします！"
+  ];
+  var icon='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2" fill="#c9a874"/><path d="M3.5 21c.8-4.6 4.2-7 8.5-7s7.7 2.4 8.5 7z" fill="#c9a874"/></svg>';
+  var box=document.getElementById('voices');
+  voices.forEach(function(v){
+    var d=document.createElement('div');d.className='voice';
+    d.innerHTML='<div class="ic">'+icon+'</div><div class="bub"></div>';
+    d.querySelector('.bub').textContent=v;box.appendChild(d);
+  });
+
   var KEY='yun_ever_first_visit';
   var first=null;
   try{first=Number(localStorage.getItem(KEY));}catch(e){}
