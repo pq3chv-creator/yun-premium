@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>【3日間限定】AIフク業完全攻略プレミアム動画</title>
+<meta property="og:title" content="【3日間限定】AIフク業完全攻略プレミアム動画">
+<meta property="og:image" content="hero.jpg">
+<style>
+:root{--pink:#e8466b;--pink-soft:#fff1f3;--ink:#3a2a2e;--green:#06c755}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff7f2 0%,#fdeef3 100%);line-height:1.8;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 0 48px}
+.hero{display:block;width:100%;height:auto}
+.box{margin:20px 16px;padding:20px 16px;background:#fff;border-radius:16px;box-shadow:0 4px 16px rgba(232,70,107,.12);text-align:center}
+.notice{font-weight:700;color:var(--pink);font-size:17px}
+.timer-label{font-weight:700;font-size:15px;margin-bottom:8px}
+.timer{display:flex;justify-content:center;gap:8px}
+.unit{min-width:64px;background:var(--pink);color:#fff;border-radius:10px;padding:8px 4px 6px}
+.num{display:block;font-size:28px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.per{display:block;font-size:12px;font-weight:700}
+.deadline{margin-top:10px;font-size:14px;font-weight:700}
+.video{position:relative;margin:20px 16px;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lead{font-size:16px;font-weight:700}
+.lead strong{color:var(--pink);font-size:18px}
+.btn{display:block;margin:16px auto 0;max-width:420px;padding:18px 12px;background:var(--green);color:#fff;font-size:18px;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:0 6px 0 #04a045;animation:pulse 1.8s ease-in-out infinite}
+.btn small{display:block;font-size:12px;font-weight:700;opacity:.95}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.sub{display:inline-block;margin-top:14px;font-size:13px;color:#7a6a6e}
+.ended{display:none}
+.is-ended .live{display:none}
+.is-ended .ended{display:block}
+footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="hero" src="hero.jpg" alt="2027年最新版 最短で月20万を目指す AIフク業完全攻略プレミアム動画">
+
+  <div class="live">
+    <div class="box">
+      <p class="notice">⚠️この動画は3日間限定公開です</p>
+      <p class="timer-label">視聴期限まで残り</p>
+      <div class="timer" aria-live="polite">
+        <div class="unit"><span class="num" id="d">-</span><span class="per">日</span></div>
+        <div class="unit"><span class="num" id="h">-</span><span class="per">時間</span></div>
+        <div class="unit"><span class="num" id="m">-</span><span class="per">分</span></div>
+        <div class="unit"><span class="num" id="s">-</span><span class="per">秒</span></div>
+      </div>
+      <p class="deadline" id="deadline-text"></p>
+    </div>
+
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/G_1nbZHotVk?rel=0&playsinline=1" title="AIフク業完全攻略プレミアム動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <div class="box">
+      <p class="lead">動画を見終わったら<br>下のボタンからLINEで<br><strong>「参加希望」</strong>と送ってください☺️</p>
+      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る<small>ロードマップセミナーの日程が届きます</small></a>
+      <a class="sub" href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a>
+    </div>
+  </div>
+
+  <div class="ended">
+    <div class="box">
+      <p class="notice">視聴期限が終了しました</p>
+      <p>プレミアム動画の公開期間は終了しました。<br>ご覧いただきありがとうございました。</p>
+    </div>
+  </div>
+
+  <footer>© ゆん</footer>
+</div>
+<script>
+(function(){
+  var KEY='yun_ever_first_visit';
+  var first=null;
+  try{first=Number(localStorage.getItem(KEY));}catch(e){}
+  if(!first){first=Date.now();try{localStorage.setItem(KEY,String(first));}catch(e){}}
+  var jstOffset=9*60*60*1000;
+  var f=new Date(first+jstOffset);
+  var deadline=Date.UTC(f.getUTCFullYear(),f.getUTCMonth(),f.getUTCDate()+2,23,59,59)-jstOffset;
+  var dl=new Date(deadline+jstOffset);
+  var week='日月火水木金土'.charAt(dl.getUTCDay());
+  document.getElementById('deadline-text').textContent=(dl.getUTCMonth()+1)+'月'+dl.getUTCDate()+'日（'+week+'）23:59まで';
+  function pad(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var left=deadline-Date.now();
+    if(left<=0){document.body.classList.add('is-ended');return;}
+    var sec=Math.floor(left/1000);
+    document.getElementById('d').textContent=Math.floor(sec/86400);
+    document.getElementById('h').textContent=pad(Math.floor(sec%86400/3600));
+    document.getElementById('m').textContent=pad(Math.floor(sec%3600/60));
+    document.getElementById('s').textContent=pad(sec%60);
+    setTimeout(tick,1000);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
