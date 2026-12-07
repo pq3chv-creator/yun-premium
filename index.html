@@ -8,11 +8,11 @@
 <meta property="og:title" content="【3日間限定】AIフク業完全攻略プレミアム動画">
 <meta property="og:image" content="hero.jpg">
 <style>
-:root{--pink:#e8466b;--pink-soft:#fff1f3;--ink:#3a2a2e;--green:#06c755}
+:root{--pink:#e8466b;--coral:#ec7a6a;--ink:#3a2a2e;--green:#06c755;--band:linear-gradient(90deg,#c9a3c6 0%,#ec7f74 55%,#f4b67a 100%)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff7f2 0%,#fdeef3 100%);line-height:1.8;-webkit-text-size-adjust:100%}
-.wrap{max-width:640px;margin:0 auto;padding:0 0 48px}
-.hero{display:block;width:100%;height:auto}
+.wrap{max-width:640px;margin:0 auto;padding:0 0 110px}
+img{display:block;width:100%;height:auto}
 .box{margin:20px 16px;padding:20px 16px;background:#fff;border-radius:16px;box-shadow:0 4px 16px rgba(232,70,107,.12);text-align:center}
 .notice{font-weight:700;color:var(--pink);font-size:17px}
 .timer-label{font-weight:700;font-size:15px;margin-bottom:8px}
@@ -29,28 +29,45 @@ body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans
 .btn small{display:block;font-size:12px;font-weight:700;opacity:.95}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
 .sub{display:inline-block;margin-top:14px;font-size:13px;color:#7a6a6e}
+.sec{margin:36px 0 0}
+.sec h2{margin:0 16px 14px;padding:12px 10px;background:var(--band);color:#fff;font-size:19px;font-weight:800;text-align:center;border-radius:12px;letter-spacing:.04em;line-height:1.5}
+.sec h2 small{display:block;font-size:13px;font-weight:700;opacity:.95}
+.slides{margin:0 16px;display:grid;gap:12px}
+.slides img{border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.08);background:#fff}
+.note{margin:10px 16px 0;font-size:13px;color:#7a6a6e;text-align:center}
+.intro{margin:0 16px 14px;font-size:15px;font-weight:700;text-align:center}
+.intro strong{color:var(--pink)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08);text-align:center}
+.sticky a{display:block;max-width:420px;margin:0 auto;padding:13px 10px;background:var(--green);color:#fff;font-size:16px;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:0 4px 0 #04a045}
+.sticky .left{display:block;margin-top:4px;font-size:11px;font-weight:700;color:var(--pink);font-variant-numeric:tabular-nums}
 .ended{display:none}
-.is-ended .live{display:none}
+.is-ended .live,.is-ended .sticky{display:none}
 .is-ended .ended{display:block}
-footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:24px}
+.is-ended .wrap{padding-bottom:48px}
+footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:28px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <img class="hero" src="hero.jpg" alt="2027年最新版 最短で月20万を目指す AIフク業完全攻略プレミアム動画">
+  <img src="hero.jpg" alt="2027年最新版 最短で月20万を目指す AIフク業完全攻略プレミアム動画">
 
   <div class="live">
     <div class="box">
       <p class="notice">⚠️この動画は3日間限定公開です</p>
       <p class="timer-label">視聴期限まで残り</p>
       <div class="timer" aria-live="polite">
-        <div class="unit"><span class="num" id="d">-</span><span class="per">日</span></div>
-        <div class="unit"><span class="num" id="h">-</span><span class="per">時間</span></div>
-        <div class="unit"><span class="num" id="m">-</span><span class="per">分</span></div>
-        <div class="unit"><span class="num" id="s">-</span><span class="per">秒</span></div>
+        <div class="unit"><span class="num" data-t="d">-</span><span class="per">日</span></div>
+        <div class="unit"><span class="num" data-t="h">-</span><span class="per">時間</span></div>
+        <div class="unit"><span class="num" data-t="m">-</span><span class="per">分</span></div>
+        <div class="unit"><span class="num" data-t="s">-</span><span class="per">秒</span></div>
       </div>
-      <p class="deadline" id="deadline-text"></p>
+      <p class="deadline" data-deadline></p>
     </div>
+
+    <section class="sec">
+      <h2>この動画で学べること</h2>
+      <div class="slides"><img src="img/manabu.jpg" alt="この動画で学べる事：AI初心者でも副業で安定的に月20万を稼ぐ方法／AIを使って稼ぐ仕組み／家事育児で忙しい主婦が在宅で稼ぐ方法／月20万円稼ぐ具体的な手順" loading="lazy"></div>
+    </section>
 
     <div class="video">
       <iframe src="https://www.youtube-nocookie.com/embed/G_1nbZHotVk?rel=0&playsinline=1" title="AIフク業完全攻略プレミアム動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -60,6 +77,68 @@ footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:24px}
       <p class="lead">動画を見終わったら<br>下のボタンからLINEで<br><strong>「参加希望」</strong>と送ってください☺️</p>
       <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る<small>ロードマップセミナーの日程が届きます</small></a>
       <a class="sub" href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a>
+    </div>
+
+    <section class="sec">
+      <h2>ゆんの自己紹介</h2>
+      <div class="slides">
+        <img src="img/profile.jpg" alt="ゆん 1日1時間のAI在宅ワーク。福岡のフリーランス／正社員×子育てから副業をスタート／副業開始1ヶ月で収益化／3ヶ月で月10万円達成／現在は在宅で月40〜50万円" loading="lazy">
+        <img src="img/work.jpg" alt="在宅やカフェで仕事をするゆんの写真" loading="lazy">
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>講座生の実例紹介</h2>
+      <div class="slides">
+        <img src="img/jirei1.jpg" alt="47歳 会社員 未経験から4ヶ月で月187,400円達成" loading="lazy">
+        <img src="img/jirei2.jpg" alt="35歳 育休中 子育てをしながら3ヶ月で月173,900円達成" loading="lazy">
+        <img src="img/jirei3.jpg" alt="57歳 パート スキル0から4ヶ月で月152,300円達成" loading="lazy">
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2><small>動画をご覧になった方へ</small>AI副業ロードマップセミナー</h2>
+      <div class="slides">
+        <img src="img/seminar.jpg" alt="スキル・経験・知識ゼロから月20万円を目指せる 最新版AI副業ロードマップセミナー" loading="lazy">
+        <img src="img/naiyou.jpg" alt="AI副業で月20万稼ぐまでのロードマップ／初心者でもすぐに実践できるAI副業3ステップ" loading="lazy">
+        <img src="img/shoninzu.jpg" alt="少人数限定でのセミナー開催 各日程5〜20名ほど" loading="lazy">
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>セミナーに参加した方の声</h2>
+      <div class="slides"><img src="img/koe.jpg" alt="AIロードマップセミナーに参加した方の声" loading="lazy"></div>
+      <p class="note">画像を2本の指で広げると大きく読めます</p>
+    </section>
+
+    <section class="sec">
+      <h2><small>セミナー参加者限定</small>超豪華10大特典をプレゼント</h2>
+      <div class="slides"><img src="img/tokuten.jpg" alt="10大特典はセミナー参加者限定で配布" loading="lazy"></div>
+    </section>
+
+    <section class="sec">
+      <h2>このページ経由限定の特別価格</h2>
+      <div class="slides">
+        <img src="img/kakaku.jpg" alt="AI副業ロードマップセミナー 通常価格9,800円（税込）" loading="lazy">
+        <img src="img/muryo.jpg" alt="このページ経由限定 100%OFF 通常価格9,800円→0円" loading="lazy">
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>参加方法はかんたん2ステップ</h2>
+      <div class="slides">
+        <img src="img/step.jpg" alt="STEP1 公式LINEに「参加希望」と送信 STEP2 予約フォームから希望の日時を選択" loading="lazy">
+        <img src="img/sanka.jpg" alt="「参加希望」とLINEに送ってください" loading="lazy">
+      </div>
+    </section>
+
+    <div class="box">
+      <p class="notice">このページは3日間限定公開です</p>
+      <p class="deadline" data-deadline></p>
+      <p class="lead" style="margin-top:10px">LINEで<strong>「参加希望」</strong>と送って<br>セミナーの日程を選んでください☺️</p>
+      <a class="btn" href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る<small>ロードマップセミナーの日程が届きます</small></a>
+      <a class="sub" href="https://line.me/R/ti/p/%40904ervgu">ボタンが開かない方はこちら</a>
+      <p class="note">ご不明点・ご質問は<br>LINEからお問い合わせください</p>
     </div>
   </div>
 
@@ -72,27 +151,34 @@ footer{text-align:center;font-size:12px;color:#9a8a8e;margin-top:24px}
 
   <footer>© ゆん</footer>
 </div>
+
+<div class="sticky">
+  <a href="https://line.me/R/oaMessage/%40904ervgu/?%E5%8F%82%E5%8A%A0%E5%B8%8C%E6%9C%9B">LINEで「参加希望」と送る</a>
+  <span class="left" data-left></span>
+</div>
+
 <script>
 (function(){
   var KEY='yun_ever_first_visit';
   var first=null;
   try{first=Number(localStorage.getItem(KEY));}catch(e){}
   if(!first){first=Date.now();try{localStorage.setItem(KEY,String(first));}catch(e){}}
-  var jstOffset=9*60*60*1000;
-  var f=new Date(first+jstOffset);
-  var deadline=Date.UTC(f.getUTCFullYear(),f.getUTCMonth(),f.getUTCDate()+2,23,59,59)-jstOffset;
-  var dl=new Date(deadline+jstOffset);
+  var jst=9*60*60*1000;
+  var f=new Date(first+jst);
+  var deadline=Date.UTC(f.getUTCFullYear(),f.getUTCMonth(),f.getUTCDate()+2,23,59,59)-jst;
+  var dl=new Date(deadline+jst);
   var week='日月火水木金土'.charAt(dl.getUTCDay());
-  document.getElementById('deadline-text').textContent=(dl.getUTCMonth()+1)+'月'+dl.getUTCDate()+'日（'+week+'）23:59まで';
+  var dlText=(dl.getUTCMonth()+1)+'月'+dl.getUTCDate()+'日（'+week+'）23:59まで';
+  function all(sel){return Array.prototype.slice.call(document.querySelectorAll(sel));}
+  all('[data-deadline]').forEach(function(el){el.textContent=dlText;});
   function pad(n){return n<10?'0'+n:''+n}
   function tick(){
     var left=deadline-Date.now();
     if(left<=0){document.body.classList.add('is-ended');return;}
     var sec=Math.floor(left/1000);
-    document.getElementById('d').textContent=Math.floor(sec/86400);
-    document.getElementById('h').textContent=pad(Math.floor(sec%86400/3600));
-    document.getElementById('m').textContent=pad(Math.floor(sec%3600/60));
-    document.getElementById('s').textContent=pad(sec%60);
+    var v={d:Math.floor(sec/86400),h:pad(Math.floor(sec%86400/3600)),m:pad(Math.floor(sec%3600/60)),s:pad(sec%60)};
+    all('[data-t]').forEach(function(el){el.textContent=v[el.getAttribute('data-t')];});
+    all('[data-left]').forEach(function(el){el.textContent='公開終了まで残り '+v.d+'日 '+v.h+':'+v.m+':'+v.s;});
     setTimeout(tick,1000);
   }
   tick();
