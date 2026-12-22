@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>スクショを送って「/」と打つだけ｜ChatGPTで見栄えのいい図解・マンガ・スライドを作る8つのコマンド【コピペで使える指示文つき】</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ゆんからの特典">
+<meta property="og:title" content="スクショを送って「/」と打つだけ｜ChatGPTで見栄えのいい図解・マンガ・スライドを作る8つのコマンド【コピペで使える指示文つき】">
+<meta property="og:description" content="タップして特典を受け取る">
+<meta property="og:image" content="https://assets.st-note.com/production/uploads/images/351059077/rectangle_large_type_2_541db4c3e6e6be21a6300f012045e368.png?fit=bounds&amp;quality=85&amp;width=1280">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f3ee;color:#4a4038;font-family:-apple-system,"Hiragino Sans",sans-serif}
+main{width:min(88vw,420px);background:#fff;border-radius:18px;padding:36px 24px;text-align:center;line-height:1.9;box-sizing:border-box}
+h1{font-size:20px;margin:0 0 12px}
+p{margin:0;font-size:16px}
+a{display:block;margin-top:24px;padding:14px;border-radius:999px;background:#a8705a;color:#fff;font-weight:bold;text-decoration:none}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1 id="midashi">特典を開いています</h1>
+<p id="bun">少しだけお待ちください</p>
+<a id="botan" hidden>特典を開く</a>
+</main>
+<script>
+const DATA = {"d194d43e95a1e14ec64b791fe5798a5a":"Ejku7pVq1mEUPe4a+uDg8QKYCGedb0ch6nuY0/yOfe71Yrly4pFG060ddk9ZckI2jvsXm16+geAtevZtlsvSAkJgrB/La590LJlwwG0/CbCsH01eple2Xt986URggzSzu6RZuOS+G5INvBPc3m1+hi4F+A=="};
+const $ = id => document.getElementById(id);
+function todokanai() {
+  $("midashi").textContent = "特典が届かないときは";
+  $("bun").innerHTML = "リール動画にコメントした<br>【合言葉】を<br>LINEのトークに送って下さい";
+}
+async function hiraku() {
+  const m = new URLSearchParams(location.search).get("r") || "";
+  if (!m) return todokanai();
+  const e = new TextEncoder();
+  const moto = await crypto.subtle.importKey("raw", e.encode(m), "PBKDF2", false, ["deriveBits"]);
+  const k = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: e.encode("yun-tokuten-2026"), iterations: 150000 }, moto, 384));
+  const id = [...k.slice(0, 16)].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (!Object.hasOwn(DATA, id)) return todokanai();
+  const b = Uint8Array.from(atob(DATA[id]), c => c.charCodeAt(0));
+  const kagi = await crypto.subtle.importKey("raw", k.slice(16), "AES-GCM", false, ["decrypt"]);
+  const url = new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.slice(0, 12) }, kagi, b.slice(12)));
+  if (!url.startsWith("https://note.com/")) return todokanai();
+  $("midashi").textContent = "特典の準備ができました";
+  $("bun").textContent = "自動で開かないときは、下のボタンを押して下さい";
+  $("botan").href = url;
+  $("botan").hidden = false;
+  location.href = url;
+}
+hiraku().catch(todokanai);
+</script>
+</body>
+</html>
