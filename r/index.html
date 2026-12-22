@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>特典のお届け</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f3ee;color:#4a4038;font-family:-apple-system,"Hiragino Sans",sans-serif}
+main{width:min(88vw,420px);background:#fff;border-radius:18px;padding:36px 24px;text-align:center;line-height:1.9;box-sizing:border-box}
+h1{font-size:20px;margin:0 0 12px}
+p{margin:0;font-size:16px}
+a{display:block;margin-top:24px;padding:14px;border-radius:999px;background:#a8705a;color:#fff;font-weight:bold;text-decoration:none}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1 id="midashi">特典を開いています</h1>
+<p id="bun">少しだけお待ちください</p>
+<a id="botan" hidden>特典を開く</a>
+</main>
+<script>
+const DATA = {"0ee9bfd11adfc041486fa944e2ce7337":"/QF3JHRmh5cftFpUzwaual/Vy7JeIXH1S2F7dVhwat0QEafdiPIkm8wZ6XeqJb7lR9WAm8QkhvwIYUkPHXlcrORvzRwF4CYTWmJnhjE9PVKmhQRK+tlw3QfmxOFGzkS0xYacwSzzB0TViq2xuFj+RNCYJQ==","ef9d96487d838a5edb8a631d64a681c5":"UX0fqXOEtY4QX9aXEJkuf0Xw8YucbmpqKNlMIqXDCtp03zmr9O7Y5KmRz0yS/INZLYLqZ6BL4bDSz5xSfhtF6Uf6PWEeSL5PEd8RVN4k1ANEW8q2j5IkOm2RaGsx2x3EDZW5MyKm5wvRA6dPj+VboROy4w==","1465daaa3dc013db6294bd4d833cd151":"JxhkHBKWvPdWMzqxwD3FvkUMGdZuxFKnewd24fFuZZnMcSh/4x5Xk3D6bR03Nw/ySIrIeydPzH10emMUdjBP4tDUPhgxVGlAhpCBxdjrs8EV2kFw0z49bjQ51lKRbLga8Rl8y180wPw4OUEt8p+Iu+H5bw==","7046b6cb978b78b512faebd3a23fb37c":"iZcWeMTXx6U8BRZjDP3JAMP8u3ETq27vW/6kepydXXQQuy0RRSZ68jBDFiqEoTg4OBfJD3TnYmu2XHeh3XVLYowJ+o1eJRkuWdTKhmNGZgWRy7L8jT0b2iaWKYfBFvlATB8WRvhNwITCIQCefri2qV3Cog==","411ce251eaa8251fff88c5e51455c4ab":"VtIjMWvpf+I/iLDk+8MH3RsI2EqDZ1/cvnZE7W2kZoV/aakhe3fXlbXsw/G0qEX10TE4cDcTkqYDyF8ay5xsvC3eJReo6wjYktyprAjm82cJaOsSWsW7vNoPC9GroubJLT6V76tlmIFGEAfdFjDYbBA3ZA==","fbc13362b36ee3e81910a003f3eee296":"Xcyvb8H9d3qMPOMvRuEYk4Dtwv53kB6lEsa1qJxjS3Vpuy/v3P23JVou1iIjQEP8ZuerrI/zwBeVVdcUBK9Z91FkzMuvZeqcoN6PBXGt2xnLynjvvF6s62e5kQRK9WToi0ETKZZA611jygYKqRuT70DsjQ==","32989a7bf3806edaafd4ce88ca72e05c":"w8ilbjsdQXf3ckXN+73mkzl86x1tQl+V7nTE9MwlBbdSfoga25PcTEEIUwsJq/1gUykht8Kc9AdZcX/68Sa9X8dagyP5GFijuvMuJEHYqFLOcikKu6xQwlhRrvYvbFfh6jp4i0lumpXNCteu7B1PUmG2wQ==","fccf6f7fc13b69a5f36017371c23b195":"YRZG7DQRDT1IATYGqJ1GVtaKuJ0lK2jRNw7pzwlSImLAvxJB5u8UmyBIlybmAHhiSDhhrR4qc6Vu1KyYqTfhKtVTeMaWROkLFw2/4SkyE/MxHtLjDNvGopD6pXmOPkvWq9e9wPiFTClS+zmmsxzoSJzRjg==","ac48bc4150ff7097faee014359b901fb":"78qlFzzDLozvAkvKQ3eo8TDkm7qIlGKb1VtiSbuhPv1BlJ2Foi2G7WqMIWBeUQJrTTb1Myk9gY08QomsQKqRLLwlCSAe+GFMnOC7N7V/D/MaIsHX+KBLGh3lDg8qAOLD9QJUBtR5Fv8xWgNBtGNj52V0xQ==","af1bda59bcc8b9e58151177c189002fb":"wev5qAMWXx6xX7SDF1y/K6mRyCxnMUfZ6q+Nv+fZI5e6L4TmFe8n7pJ04g0D296KjYO7UaCfBqOVEfweWMGM0tD2fLNngiar0/hCiagfjfdmdDIfOV8UsXCunCPO7VNyW8hZGAwuOBCO9yNpeToNTsqeGA==","e8c3a32d105331eda1ee3e5a92b9b400":"OZKLdrPjsEYTCZ1vlaeFPA9H4hsnvT5DVjJAjxV4FAj7NBjoS85KIylUFj402a6qV9mb9vxYZT1YAFMeGJf4lqDn2hX3IQq1CWFtc0o7NGTiyOT2ct9yjmN9sl2LPZsXl6RNIsGYevpl8yOOnH6XCG9cDA==","a3ffc78427d9e8dcbc8306cb01ecdeea":"lihr7m6kgbHxeZcDHqJGQeDjU4W2HNkTVD8NOolvQwRnGZEYt+oDadCzB3D6USdryZ6f+8F7Pqcyde6BnhXswzUVdH+LKGZf9uT3uRu5C8Prp9/xeX9N7A==","80193fb1ec762813f8773b6032fffdb7":"JW5bezWe+URNztS/7ahbvxGk/UG69EtQPxgKMehr/N/VHt1QeO5wBpePYYLlD2TtxfMvKNoYn50gEjFEcvfwZjjedOrIaKWjR5lkeRovni18GqDIUl2eng==","c55c9e209c399a1bd58c51c018816069":"MUaHSPd8bkwLKZy1hKhxG5B5i6xPptMoFzyq10M6lPvzxlg6atnf01nO1hmJ26EqrB8jMXK62+V+bxt+Oh87kTzRbYe3on8vsjgfxgh8G3gdLNr+I5RweQ==","6a93add786703989aedb1736d40ec5c7":"fy2gFZT0OyNMk5305U5fvdbkBlfZC04J8i1IliftyjL3g4NGiDIR1HqR5abm1LPsU2Ktdbf/8xxxpjjFJbTL4nA2UeJP3Bj9pMyIBe9jG04olFl+HQetEg==","2bc77c598a5412616af43b2b348f6d85":"w8qmEHkUpfOX8w5dj6ZaeyGp4Q9DKsGCKGu1JntZ9bbjOv9Oyif736O1bh13Fj6APFQwjDkDI++w1M8ifEEcbVRVAOFeDpntOk26yU2uG9FeUXIuaqcZVQ==","8f0cf3697a08937a2c44b052ae867f1c":"et+PGI9p2ti/g9oMjI0bSr7iFBXDCTwmuDuG24P4R6Y5csbabar4kalcxdLVOHSyj77DkwZXQRUmGtg3A7xBOf09I7T1p812cpLw9iQC8IwG3mvmdxtVug==","7045357f9382425a992f6f9fa65437b0":"2put7PWIRJmAUx81n4iaqsWoZbxvz4SDuHe+KbZHyjcm5Zb9M+SpMwB+Tx78lxQjuaL9IGwxwRR93/DcpOHv3L3o9B3JgQ1fECAnjhSysvYmk9V3OTnhMw==","b6149f50af6cdd31ede94bcaa3152fb1":"iLB9HsoMQ8gz8mn0JK8ZjQLiFsDCg6zNal7n56WrjmyBAHl1qDX/2Mpax94PJAvfUN8DnzrkV5m6xBetgxE0KOHorgDczF+TgPcUcXn0yKMnZWSLianCew==","ea7edef3b2681fccc98381fa82cd1628":"AcE1x+d0a38voidvIOQM1XMDyJJGzeIyjUrIxom+NCFZNTY/jucAGjUEIokxAX66kiidQR4ZHhtaIBpZjZBaMjU+RM4rKTNz0a3WlFeOYSQqPyJRzzXrbwUS1pj72sopAQt4GY4PH6i0MJMVICtZZIXzAQ==","5d3c436043f08e8d5cb4784562b49b26":"yjgbfmD/ndhvjFIcu+Mz9Vh05OvhGzWtS3ZXL78N3jYSun3lzxFjl1SpjRicl0tqTREZ/eXvomdrXjx61l7vvzeozjEzTMO5yclMmOwTKBBCvwRmY8hdMvWtxwvjpIWIeTxVxbGSkkrN01GJo87c1t7mnA==","57ec102bc77ef47f81d50120a2599332":"hryUnASwlvkfpVQ+SgLD//yGG3HxtwAFtf13poo+CGqaPl/ehFrgQiiZ3APJ+dl1SY9K5V90EDY5LpzvAO3z2i3I88F+eWjttOv/G0CxZ0YvIarybsWC1fZjvbrGFxITE7kWhaAJPhWev92cgeiSo6G53g==","d194d43e95a1e14ec64b791fe5798a5a":"NHK8AymtcQI3cUkFM0oVLK/Hlms2RYx/emDTHu6uGK071yd3QhExRFBvULEp432E7rnZlOZh/ue/1B5weBoFSkjpMcLPSZvHN5Z/aKOv/wkpbNX+RCo+4LIZ0IgzGEtQhe6tKgZAb18Id4NF0Xxt2e0Suw==","3e79027fa89b94e2d01991da94ee8c45":"WlkVef73rbqeVmNyhsSQ9M4V04IyqkqjHRFtNTHiy3qh+zdasDkHI2+LKg2j6+lE1Xeh4rzQUtNU03ASIq0MK0xse670hWBlrFXqlMGYUqtRyhKTKaz1W0wK//7efiviJoMzO7qkLBeCBYjwZxiPSKrJFA==","4dafcfe09291353ad5f9da821553cb24":"iAXut9GlkNVcuhiBLX3Pv/VDDWedFvOAyizbM0LqsfwWu3acbE4sGA27tkinDd6wuvOl2sAzckSG3PUbJkn5WIBn9ruiFb+AGCMyDiZij5fbbzRTF9mymAZERO7Fuf4r5IngElfB4ixugDUdfWK5KFJcBA=="};
+const $ = id => document.getElementById(id);
+function todokanai() {
+  $("midashi").textContent = "特典が届かないときは";
+  $("bun").innerHTML = "リール動画にコメントした<br>【合言葉】を<br>LINEのトークに送って下さい";
+}
+async function hiraku() {
+  const m = new URLSearchParams(location.search).get("r") || "";
+  if (!m) return todokanai();
+  const e = new TextEncoder();
+  const moto = await crypto.subtle.importKey("raw", e.encode(m), "PBKDF2", false, ["deriveBits"]);
+  const k = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: e.encode("yun-tokuten-2026"), iterations: 150000 }, moto, 384));
+  const id = [...k.slice(0, 16)].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (!Object.hasOwn(DATA, id)) return todokanai();
+  const b = Uint8Array.from(atob(DATA[id]), c => c.charCodeAt(0));
+  const kagi = await crypto.subtle.importKey("raw", k.slice(16), "AES-GCM", false, ["decrypt"]);
+  const url = new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.slice(0, 12) }, kagi, b.slice(12)));
+  if (!url.startsWith("https://note.com/")) return todokanai();
+  $("midashi").textContent = "特典の準備ができました";
+  $("bun").textContent = "自動で開かないときは、下のボタンを押して下さい";
+  $("botan").href = url;
+  $("botan").hidden = false;
+  location.href = url;
+}
+hiraku().catch(todokanai);
+</script>
+</body>
+</html>
